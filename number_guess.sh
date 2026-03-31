@@ -68,3 +68,4 @@ else
   # Otherwise, just update games played
   UPDATE_RESULT=$($PSQL "UPDATE users SET games_played = $GAMES_PLAYED WHERE username='$USERNAME'")
 fi# feature: database setup
+# feature: game loop
